@@ -4,7 +4,7 @@
 
 Teen Patti Lab is an interactive, browser-based training game designed to help players recognise Teen Patti card combinations, understand hand rankings and improve their decision-making speed.
 
-**🎮 [PLAY TEEN PATTI LAB](https://reyanshsinghar23.github.io/teen-patti-lab/)**
+**🎮 [PLAY TEEN PATTI LAB](https://reyanshsinghar23.github.io/Teen-Patti-Lab/)**
 
 ---
 
