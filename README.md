@@ -102,3 +102,6 @@ Teen Patti Lab is an educational and recreational card-recognition trainer. It d
 **Type:** Interactive Browser Game  
 **Platform:** Web  
 **License:** See LICENSE file.
+
+
+Teen Patti Lab — Interactive learning project.
